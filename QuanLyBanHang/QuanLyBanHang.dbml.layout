@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 25.75" name="QuanLyBanHang">
+  <DataContextMoniker Name="/QuanLyBanHangDataContext" />
+  <nestedChildShapes>
+    <classShape Id="5e08f15e-b9d8-4a33-b137-3decb2433104" absoluteBounds="6.25, 4, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/BinhLuan" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7d7d231d-c179-45b3-b827-39b449e29367" absoluteBounds="6.265, 4.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3a7c514a-98a5-4c9f-abb1-3681f455f82c" absoluteBounds="1.5, 17.5, 2, 2.732403971354163">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/ThanhVien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2ec0ebc0-8c59-4e5b-910a-d8279c51851b" absoluteBounds="1.5150000000000001, 17.96, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="92286398-6a43-4865-95cc-d84d5ad4fd25" absoluteBounds="6.25, 0.75, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/ChiTietDonDatHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5b496de7-e237-402a-9c0b-e9616eb14563" absoluteBounds="6.265, 1.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="62fd879d-fbbd-4d81-8fe2-8bfafa2acd3a" absoluteBounds="6.25, 7.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/ChiTietPhieuNhap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="574b0d9d-c40a-455c-83a2-1b1c55e112f9" absoluteBounds="6.265, 8.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b31b3adf-aec5-4f6d-b450-d556e96367db" absoluteBounds="3.5, 13.625, 2, 2.5401025390624987">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/DonDatHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="688c97ee-a431-4c22-990a-c9fdf1f8cfc1" absoluteBounds="3.515, 14.085, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3c3afdbc-d4eb-43c9-9403-54ff528236aa" absoluteBounds="0.75, 13.875, 2, 1.9631982421874987">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/KhachHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4b181b1e-7c25-43c7-97bd-f7de6e6c848e" absoluteBounds="0.765, 14.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="178cf307-bf62-44fd-aa16-8cfc14ccf0a8" absoluteBounds="0.75, 11, 2, 1.5785953776041648">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/LoaiSanPham" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d3bf6cfe-66d2-4120-8129-ae90c4ecf1fa" absoluteBounds="0.765, 11.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="608297d5-4831-4926-968f-05a05b3fe88f" absoluteBounds="1.75, 21.125, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/LoaiThanhVien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8cfee289-c6df-42e9-8243-5ccf46cd6680" absoluteBounds="1.7650000000000001, 21.585, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="72d7b835-7476-4541-9056-6b4af0fb64bb" absoluteBounds="4.5, 21.125, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/LoaiThanhVien_Quyen" />
+      <nestedChildShapes>
+        <elementListCompartment Id="74c0417e-328e-4c2a-97d3-fae53df94194" absoluteBounds="4.515, 21.585, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5ea93c5b-f7f4-4c11-b6f3-132c6d4d38ef" absoluteBounds="0.75, 7.75, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/NhaCungCap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3665ff0c-bf0e-4efa-8421-1c5e6d3e2a9c" absoluteBounds="0.765, 8.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="05e6ac64-9e1b-4670-85d6-66102d7546c4" absoluteBounds="0.75, 4.875, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/NhaSanXuat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3d66fbb6-70bc-4c65-9c14-fcfdafbc8354" absoluteBounds="0.765, 5.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8b071da1-1646-4efe-bff4-223fb63ccbeb" absoluteBounds="3.5, 8, 2, 1.5785953776041675">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/PhieuNhap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="897be7ab-b1cf-4b7a-b4a4-9e0b5c4a181a" absoluteBounds="3.515, 8.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="526c9f27-6a55-43c3-8951-e3193c37cac8" absoluteBounds="1.75, 24.25, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/Quyen" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3e7191ef-9a34-4c37-b707-f4e5bd4b06a0" absoluteBounds="1.7650000000000001, 24.71, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" absoluteBounds="3.5, 2.25, 2, 4.8477197265625005">
+      <DataClassMoniker Name="/QuanLyBanHangDataContext/SanPham" />
+      <nestedChildShapes>
+        <elementListCompartment Id="07065ab1-468c-4a3e-a7cd-9288bf4eaba2" absoluteBounds="3.515, 2.71, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.5 : 17.5); (3.875 : 17.125); (5.875 : 17.125); (5.875 : 5.95359537760417); (6.00357443490112 : 5.82502094270304 : JumpStart); (6.12142556509888 : 5.70716981250529 : JumpEnd); (6.25 : 5.57859537760417)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/ThanhVien/ThanhVien_BinhLuan" />
+      <nodes>
+        <classShapeMoniker Id="3a7c514a-98a5-4c9f-abb1-3681f455f82c" />
+        <classShapeMoniker Id="5e08f15e-b9d8-4a33-b137-3decb2433104" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 13.6865374615385); (5.81607443490112 : 13.3704630266373 : JumpStart); (5.93392556509888 : 13.2526118964396 : JumpEnd); (6.0625 : 13.1240374615385); (6.0625 : 1.73159912109375); (6.25 : 1.73159912109375)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/DonDatHang/DonDatHang_ChiTietDonDatHang" />
+      <nodes>
+        <classShapeMoniker Id="b31b3adf-aec5-4f6d-b450-d556e96367db" />
+        <classShapeMoniker Id="92286398-6a43-4865-95cc-d84d5ad4fd25" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 14.8565991210937); (3.5 : 14.8565991210937)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/KhachHang/KhachHang_DonDatHang" />
+      <nodes>
+        <classShapeMoniker Id="3c3afdbc-d4eb-43c9-9403-54ff528236aa" />
+        <classShapeMoniker Id="b31b3adf-aec5-4f6d-b450-d556e96367db" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 17.5); (2.125 : 15.8381982421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/ThanhVien/ThanhVien_KhachHang" />
+      <nodes>
+        <classShapeMoniker Id="3a7c514a-98a5-4c9f-abb1-3681f455f82c" />
+        <classShapeMoniker Id="3c3afdbc-d4eb-43c9-9403-54ff528236aa" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.625 : 21.125); (2.625 : 20.2324039713542)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/LoaiThanhVien/LoaiThanhVien_ThanhVien" />
+      <nodes>
+        <classShapeMoniker Id="608297d5-4831-4926-968f-05a05b3fe88f" />
+        <classShapeMoniker Id="3a7c514a-98a5-4c9f-abb1-3681f455f82c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(3.75 : 21.8181469726563); (4.5 : 21.8181469726563)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/LoaiThanhVien/LoaiThanhVien_LoaiThanhVien_Quyen" />
+      <nodes>
+        <classShapeMoniker Id="608297d5-4831-4926-968f-05a05b3fe88f" />
+        <classShapeMoniker Id="72d7b835-7476-4541-9056-6b4af0fb64bb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 8.78929768880208); (5.79166666666667 : 8.78929768880208 : JumpStart); (5.95833333333333 : 8.78929768880208 : JumpEnd); (5.97916666666667 : 8.78929768880208 : JumpStart); (6.14583333333333 : 8.78929768880208 : JumpEnd); (6.25 : 8.78929768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/PhieuNhap/PhieuNhap_ChiTietPhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="8b071da1-1646-4efe-bff4-223fb63ccbeb" />
+        <classShapeMoniker Id="62fd879d-fbbd-4d81-8fe2-8bfafa2acd3a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.78929768880208); (3.04166666666667 : 8.78929768880208 : JumpStart); (3.20833333333333 : 8.78929768880208 : JumpEnd); (3.5 : 8.78929768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/NhaCungCap/NhaCungCap_PhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="5ea93c5b-f7f4-4c11-b6f3-132c6d4d38ef" />
+        <classShapeMoniker Id="8b071da1-1646-4efe-bff4-223fb63ccbeb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(3.75 : 24.8469962565104); (5.5 : 24.8469962565104); (5.5 : 22.5112939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/Quyen/Quyen_LoaiThanhVien_Quyen" />
+      <nodes>
+        <classShapeMoniker Id="526c9f27-6a55-43c3-8951-e3193c37cac8" />
+        <classShapeMoniker Id="72d7b835-7476-4541-9056-6b4af0fb64bb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 4.75804518880208); (5.97916666666667 : 4.75804518880208 : JumpStart); (6.14583333333333 : 4.75804518880208 : JumpEnd); (6.25 : 4.75804518880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/SanPham/SanPham_BinhLuan" />
+      <nodes>
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+        <classShapeMoniker Id="5e08f15e-b9d8-4a33-b137-3decb2433104" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.48159912109375); (5.97916666666667 : 2.48159912109375 : JumpStart); (6.14583333333333 : 2.48159912109375 : JumpEnd); (6.25 : 2.48159912109375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/SanPham/SanPham_ChiTietDonDatHang" />
+      <nodes>
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+        <classShapeMoniker Id="92286398-6a43-4865-95cc-d84d5ad4fd25" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 7.03618026502404); (5.81607443490112 : 7.35225469992516 : JumpStart); (5.93392556509888 : 7.47010583012292 : JumpEnd); (5.9375 : 7.47368026502404); (5.9375 : 8.30089684440104); (5.97916666666667 : 8.30089684440104 : JumpStart); (6.14583333333333 : 8.30089684440104 : JumpEnd); (6.25 : 8.30089684440104)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/SanPham/SanPham_ChiTietPhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+        <classShapeMoniker Id="62fd879d-fbbd-4d81-8fe2-8bfafa2acd3a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 11.0012133041366); (3.125 : 10.6262133041366); (3.125 : 4.67385986328125); (3.5 : 4.67385986328125)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/LoaiSanPham/LoaiSanPham_SanPham" />
+      <nodes>
+        <classShapeMoniker Id="178cf307-bf62-44fd-aa16-8cfc14ccf0a8" />
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 7.81191525225361); (3.06607443490112 : 7.49584081735248 : JumpStart); (3.18392556509888 : 7.37798968715473 : JumpEnd); (3.3125 : 7.24941525225361); (3.3125 : 5.91704179492188); (3.5 : 5.91704179492188)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/NhaCungCap/NhaCungCap_SanPham" />
+      <nodes>
+        <classShapeMoniker Id="5ea93c5b-f7f4-4c11-b6f3-132c6d4d38ef" />
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.33352089746094); (3.04166666666667 : 5.33352089746094 : JumpStart); (3.20833333333333 : 5.33352089746094 : JumpEnd); (3.5 : 5.33352089746094)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyBanHangDataContext/NhaSanXuat/NhaSanXuat_SanPham" />
+      <nodes>
+        <classShapeMoniker Id="05e6ac64-9e1b-4670-85d6-66102d7546c4" />
+        <classShapeMoniker Id="abe4e285-12b7-482e-b27c-aa3a4e3c7700" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

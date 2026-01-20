@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmloaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmloaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmbieudosanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmbieudosanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmbieudo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmbieudo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\hoc tap\\file clou\\n\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87B0D021-1FF3-40DE-842F-E008706DA988}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 383,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmQuanLyBanHang.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmQuanLyBanHang.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmQuanLyBanHang.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmQuanLyBanHang.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\frmQuanLyBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:00:37.887Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLogin.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmLogin.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLogin.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:00:35.838Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLoaiSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLoaiSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmLoaiSanPham.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLoaiSanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\frmLoaiSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:00:33.106Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmBieuDoSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmBieuDoSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmBieuDoSanPham.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmBieuDoSanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\frmBieuDoSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:00:29.812Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmBieuDo.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmBieuDo.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmBieuDo.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmBieuDo.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\frmBieuDo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T16:00:29.325Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmQuanLyNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\FrmQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\FrmQuanLyNhanVien.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\FrmQuanLyNhanVien.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\FrmQuanLyNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T09:05:04.277Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Program.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\Program.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T09:56:08.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLogin.Designer.cs",
+              "DocumentMoniker": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLogin.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\frmLogin.Designer.cs",
+              "ToolTip": "C:\\Hoc Tap\\File Clou\\N\u1ED9p \u0111\u1ED3 \u00E1n cu\u1ED1i k\u1EF3\\QuanLyBanHang\\frmLogin.Designer.cs",
+              "RelativeToolTip": "QuanLyBanHang\\frmLogin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T07:10:33.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
